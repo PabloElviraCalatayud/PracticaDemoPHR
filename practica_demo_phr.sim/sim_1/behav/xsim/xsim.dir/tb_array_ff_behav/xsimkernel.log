@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_array_ff_behav/xsimk -simmode gui -wdb tb_array_ff_behav.wdb -simrunnum 0 -socket 52015
+Design successfully loaded
+Design Loading Memory Usage: 199472 KB (Peak: 199524 KB)
+Design Loading CPU Usage: 590 ms
+Simulation completed
+Simulation Memory Usage: 281208 KB (Peak: 338740 KB)
+Simulation CPU Usage: 590 ms

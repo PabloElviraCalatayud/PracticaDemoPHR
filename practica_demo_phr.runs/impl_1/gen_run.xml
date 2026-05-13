@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1778687504">
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="dht11_pro_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="dht11_pro_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="RDI-RDI" Name="dht11_pro.vdi"/>
+  <File Type="BG-DRC" Name="dht11_pro.drc"/>
+  <File Type="BG-BGN" Name="dht11_pro.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="dht11_pro.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="dht11_pro.ltx"/>
+  <File Type="PL-LTX-FILE" Name="dht11_pro_pld.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="dht11_pro_boot.ltx"/>
+  <File Type="LTX-FILE" Name="dht11_pro.ltx"/>
+  <File Type="PL-BIF-FILE" Name="dht11_pro_pld.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="dht11_pro_boot.bif"/>
+  <File Type="BIF-FILE" Name="dht11_pro.bif"/>
+  <File Type="MMI-FILE" Name="dht11_pro.mmi"/>
+  <File Type="RBD_FILE" Name="dht11_pro.rbd"/>
+  <File Type="NPI_FILE" Name="dht11_pro.npi"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="dht11_pro_pld_unmask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="dht11_pro_pld_unmask_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="dht11_pro_pld_mask.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="dht11_pro_pld_markers.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="dht11_pro_pld_clear.rcdo"/>
+  <File Type="PL-RCDO-FILE" Name="dht11_pro_pld.rcdo"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="dht11_pro_pld_unmask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="dht11_pro_pld_shutdown.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="dht11_pro_pld_mask.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="dht11_pro_pld_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="dht11_pro_pld.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="dht11_pro_boot_markers.rnpi"/>
+  <File Type="BOOT_RNPI_FILE" Name="dht11_pro_boot.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="dht11_pro_markers.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="dht11_pro_markers.rnpi"/>
+  <File Type="RCDO-FILE" Name="dht11_pro.rcdo"/>
+  <File Type="RNPI_FILE" Name="dht11_pro.rnpi"/>
+  <File Type="CFI_FILE" Name="dht11_pro.cfi"/>
+  <File Type="RCFI_FILE" Name="dht11_pro.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="dht11_pro_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="dht11_pro_boot.pdi"/>
+  <File Type="PDI-FILE" Name="dht11_pro.pdi"/>
+  <File Type="BITSTR-MMI" Name="dht11_pro.mmi"/>
+  <File Type="BITSTR-BMM" Name="dht11_pro_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="dht11_pro.nky"/>
+  <File Type="BITSTR-RBT" Name="dht11_pro.rbt"/>
+  <File Type="BITSTR-MSK" Name="dht11_pro.msk"/>
+  <File Type="BG-BIN" Name="dht11_pro.bin"/>
+  <File Type="BG-BIT" Name="dht11_pro.bit"/>
+  <File Type="NOC_SOLUTION_FILE" Name="dht11_pro.ncr"/>
+  <File Type="NOC_TRAFFIC_SPEC_FILE" Name="dht11_pro.nts"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="bubble_system_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="bubble_system_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="bubble_system_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="bubble_system_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="bubble_system_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="bubble_system_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="dht11_pro_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="dht11_pro_postroute_physopt.dcp"/>
+  <File Type="ROUTE-RQS-PB" Name="dht11_pro_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="dht11_pro_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="dht11_pro_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="dht11_pro_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="dht11_pro_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="dht11_pro_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="dht11_pro_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="dht11_pro_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="dht11_pro_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="dht11_pro_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="dht11_pro_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="dht11_pro_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="dht11_pro_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="dht11_pro_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="dht11_pro_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="dht11_pro_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="dht11_pro_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="dht11_pro_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="dht11_pro_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="dht11_pro_drc_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="dht11_pro_utilization_routed.pb"/>
+  <File Type="ROUTE-UTIL" Name="dht11_pro_utilization_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="dht11_pro_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="dht11_pro_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="dht11_pro_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="dht11_pro_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="dht11_pro_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="dht11_pro_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="dht11_pro_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="dht11_pro_postplace_pwropt.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="dht11_pro_rqa_placed.pb"/>
+  <File Type="PLACE-TIMING" Name="dht11_pro_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="dht11_pro_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="dht11_pro_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="dht11_pro_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="dht11_pro_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="dht11_pro_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="dht11_pro_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="dht11_pro_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="dht11_pro_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="dht11_pro_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="dht11_pro_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="dht11_pro_pwropt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="dht11_pro_rqa_opted.pb"/>
+  <File Type="OPT-TIMING" Name="dht11_pro_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="dht11_pro.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="dht11_pro_methodology_drc_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="dht11_pro_utilization_opted.pb"/>
+  <File Type="OPT-UTIL" Name="dht11_pro_utilization_opted.rpt"/>
+  <File Type="OPT-DRC" Name="dht11_pro_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="dht11_pro_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="dht11_pro_timing_summary_init.rpt"/>
+  <File Type="REPORTS-TCL" Name="dht11_pro_reports.tcl"/>
+  <File Type="PA-TCL" Name="dht11_pro.tcl"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/my_types.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/bubble_system.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/d_flip_flop.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/array_ff.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/array_reg.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/compare_swap.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/bubble_step.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/clk_div.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/hex_to_7seg.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/display_driver.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/control_unit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/edge_detector.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/load_controller.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/dht11_top.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="dht11_pro"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/constraints.xdc">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/new/dht11.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/d_ff.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed May 13 17:51:46 2026
+# Process ID         : 31655
+# Current directory  : /home/pelvira/Documents/Proyectos/Algoritmos_VHDL/practica_demo_phr/practica_demo_phr.runs/synth_1
+# Command line       : vivado -log dht11_pro.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source dht11_pro.tcl
+# Log file           : /home/pelvira/Documents/Proyectos/Algoritmos_VHDL/practica_demo_phr/practica_demo_phr.runs/synth_1/dht11_pro.vds
+# Journal file       : /home/pelvira/Documents/Proyectos/Algoritmos_VHDL/practica_demo_phr/practica_demo_phr.runs/synth_1/vivado.jou
+# Running On         : pcmain
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.4 LTS
+# Processor Detail   : AMD Ryzen 7 7700X 8-Core Processor
+# CPU Frequency      : 5335.545 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 32711 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41301 MB
+# Available Virtual  : 35784 MB
+#-----------------------------------------------------------
+source dht11_pro.tcl -notrace

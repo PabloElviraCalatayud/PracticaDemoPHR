@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "secureip" --snapshot "tb_compare_swap_behav" "xil_defaultlib.tb_compare_swap" -log "elaborate.log" 

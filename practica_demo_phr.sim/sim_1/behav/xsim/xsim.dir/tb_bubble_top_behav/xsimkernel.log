@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_bubble_top_behav/xsimk -simmode gui -wdb tb_bubble_top_behav.wdb -simrunnum 0 -socket 60993
+Design successfully loaded
+Design Loading Memory Usage: 199448 KB (Peak: 199500 KB)
+Design Loading CPU Usage: 600 ms
+Simulation completed
+Simulation Memory Usage: 285284 KB (Peak: 338716 KB)
+Simulation CPU Usage: 620 ms
